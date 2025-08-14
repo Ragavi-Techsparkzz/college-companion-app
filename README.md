@@ -1,17 +1,29 @@
+
+
 # 🎓 College Companion App
 
-A smart and responsive student dashboard to manage **timetables**, **assignments**, **notes**, and **subjects** – all in one place. Designed for seamless access across web and mobile devices.
+[![Live Demo](https://img.shields.io/badge/Demo-Live-brightgreen?style=for-the-badge)](https://college-companion-app-711.created.app/)  
+[![License](https://img.shields.io/badge/License-MIT-blue.svg?style=for-the-badge)](LICENSE)  
+[![Made with React](https://img.shields.io/badge/Made_with-React-61DAFB?style=for-the-badge&logo=react&logoColor=white)](https://react.dev/)  
+
+---
+
+## 📌 Overview
+The **College Companion App** is a smart student dashboard that helps manage **timetables, assignments, notes, and subjects** in one place.  
+It is responsive, mobile-friendly, and designed to make student life easier.  
+
+**🔗 Live Demo:** [college-companion-app-711.created.app](https://college-companion-app-711.created.app/)
 
 ---
 
 ## 🚀 Features
-- 📅 **Class Timetable** – Easily manage your daily class schedules.  
+- 📅 **Class Timetable** – Manage your daily schedule.  
 - ✅ **Assignment Tracking** – Add, delete, and auto-remove expired tasks.  
-- 🔍 **Search & Filter** – Quickly find assignments, subjects, or notes.  
+- 🔍 **Search & Filter** – Quickly find assignments or notes.  
 - 📚 **Subject Management** – Organize courses and instructors.  
-- 📝 **Notes System** – Tag and manage study notes.  
+- 📝 **Notes System** – Keep track of important study materials.  
 - 📲 **Responsive & Mobile-Friendly** – Works on all devices.  
-- 🔔 **Smart Notifications** – Alerts for upcoming deadlines (planned).  
+- 🔔 **Smart Notifications** – Alerts for upcoming deadlines *(coming soon)*.  
 
 ---
 
