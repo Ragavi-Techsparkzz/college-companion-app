@@ -11,8 +11,6 @@
 The **College Companion App** is a smart student dashboard that helps manage **timetables, assignments, notes, and subjects** in one place.  
 It is responsive, mobile-friendly, and designed to make student life easier.  
 
-**🔗 Live Demo:** [college-companion-app-711.created.app](https://college-companion-app-711.created.app/)
-
 ---
 
 ## 🚀 Features
